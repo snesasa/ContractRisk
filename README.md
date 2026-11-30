@@ -28,7 +28,7 @@
 
 ### 1. Start Local PostgreSQL (Port 5433)
 ```powershell
-& "D:\installedapps\PostgreSQL\18\bin\postgres.exe" -D "D:\NLP NEW\storage\pgdata"
+pg_ctl -D "<YOUR_POSTGRES_DATA_DIRECTORY>" -o "-p 5433" start
 ```
 
 ### 2. Start Local Ollama & Pull Model
