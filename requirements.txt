@@ -1,0 +1,19 @@
+# ContractRiskAI Backend and ML Dependencies
+fastapi>=0.110.0
+uvicorn>=0.28.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+sqlalchemy>=2.0.28
+alembic>=1.13.1
+psycopg2-binary>=2.9.9
+python-multipart>=0.0.9
+httpx>=0.27.0
+pymupdf>=1.23.26
+torch>=2.2.0
+transformers>=4.38.0
+scikit-learn>=1.4.0
+sentence-transformers>=2.5.0
+faiss-cpu>=1.8.0
+pandas>=2.2.0
+numpy>=1.26.0
+pytest>=8.0.0

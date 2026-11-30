@@ -1,0 +1,656 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "dataset_version": "1.0",
+  "best_checkpoint": "ml/models/bert_contract_classifier",
+  "best_epoch": 25,
+  "training_configuration": {
+    "epochs": 40,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "max_sequence_length": 96,
+    "random_seed": 42,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "scheduler": "cosine_schedule_with_warmup",
+    "warmup_ratio": 0.1,
+    "fine_tuned_layers": "pre_classifier + classifier (frozen DistilBERT encoder)",
+    "device": "cpu",
+    "threads": 8,
+    "feature_extraction_seconds": 948.1,
+    "head_training_seconds": 100.89
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.2792309893279517,
+      "val_loss": 2.755671501159668,
+      "val_accuracy": 0.3523809523809524,
+      "val_macro_f1": 0.11290164660593528,
+      "val_weighted_f1": 0.26417647065662725,
+      "duration_seconds": 2.55
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.2601233059618653,
+      "val_loss": 1.8713081518809,
+      "val_accuracy": 0.5164021164021164,
+      "val_macro_f1": 0.25104137222957146,
+      "val_weighted_f1": 0.4624947657955594,
+      "duration_seconds": 1.91
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.6406102410885466,
+      "val_loss": 1.4726693272590636,
+      "val_accuracy": 0.6084656084656085,
+      "val_macro_f1": 0.35015410556975396,
+      "val_weighted_f1": 0.5755562797927195,
+      "duration_seconds": 1.48
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.3710552484047513,
+      "val_loss": 1.3183562596638998,
+      "val_accuracy": 0.6232804232804233,
+      "val_macro_f1": 0.3898427427452568,
+      "val_weighted_f1": 0.5892628648793756,
+      "duration_seconds": 1.31
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.1937724399466474,
+      "val_loss": 1.2131486813227335,
+      "val_accuracy": 0.6550264550264551,
+      "val_macro_f1": 0.43486208972602963,
+      "val_weighted_f1": 0.6315793251809472,
+      "duration_seconds": 1.47
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.093232487930971,
+      "val_loss": 1.1387062033017477,
+      "val_accuracy": 0.6751322751322751,
+      "val_macro_f1": 0.47222353471299916,
+      "val_weighted_f1": 0.6538858671990545,
+      "duration_seconds": 1.14
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.0097237134180148,
+      "val_loss": 1.1479955554008483,
+      "val_accuracy": 0.6613756613756614,
+      "val_macro_f1": 0.4667144162868649,
+      "val_weighted_f1": 0.6412993620539589,
+      "duration_seconds": 1.8
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.938576186905388,
+      "val_loss": 1.0544928709665935,
+      "val_accuracy": 0.6984126984126984,
+      "val_macro_f1": 0.4818396338414516,
+      "val_weighted_f1": 0.6760501611180523,
+      "duration_seconds": 1.43
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.8852205131234241,
+      "val_loss": 1.073866359392802,
+      "val_accuracy": 0.6878306878306878,
+      "val_macro_f1": 0.4967374208148143,
+      "val_weighted_f1": 0.668600610562391,
+      "duration_seconds": 1.91
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.855344030035644,
+      "val_loss": 1.0521026968955993,
+      "val_accuracy": 0.7058201058201058,
+      "val_macro_f1": 0.5319655740318466,
+      "val_weighted_f1": 0.6915075873482641,
+      "duration_seconds": 1.82
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.8074006160267261,
+      "val_loss": 0.9921399633089701,
+      "val_accuracy": 0.7174603174603175,
+      "val_macro_f1": 0.5672346940612775,
+      "val_weighted_f1": 0.7028363986634233,
+      "duration_seconds": 1.66
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.7673884074227149,
+      "val_loss": 1.0390723824501038,
+      "val_accuracy": 0.7026455026455026,
+      "val_macro_f1": 0.5409271885451381,
+      "val_weighted_f1": 0.6868709816696986,
+      "duration_seconds": 1.42
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.7324170332495906,
+      "val_loss": 1.0080215096473695,
+      "val_accuracy": 0.7142857142857143,
+      "val_macro_f1": 0.5889537196781967,
+      "val_weighted_f1": 0.7005286959754508,
+      "duration_seconds": 1.49
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.7054333326195469,
+      "val_loss": 1.0114433566729228,
+      "val_accuracy": 0.7153439153439154,
+      "val_macro_f1": 0.5809673065504217,
+      "val_weighted_f1": 0.706935958330335,
+      "duration_seconds": 1.11
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.6659775716917855,
+      "val_loss": 0.9922985275586446,
+      "val_accuracy": 0.7206349206349206,
+      "val_macro_f1": 0.586356648420055,
+      "val_weighted_f1": 0.706482278490761,
+      "duration_seconds": 1.25
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.6405620006453089,
+      "val_loss": 0.9619770169258117,
+      "val_accuracy": 0.728042328042328,
+      "val_macro_f1": 0.6020155819945082,
+      "val_weighted_f1": 0.7176179265990719,
+      "duration_seconds": 1.18
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.6069381362249872,
+      "val_loss": 0.9834669589996338,
+      "val_accuracy": 0.7291005291005291,
+      "val_macro_f1": 0.6238073014056812,
+      "val_weighted_f1": 0.7209871050998927,
+      "duration_seconds": 1.9
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.5854909312324363,
+      "val_loss": 0.9731624722480774,
+      "val_accuracy": 0.7439153439153439,
+      "val_macro_f1": 0.6172941906708023,
+      "val_weighted_f1": 0.7331675699250244,
+      "duration_seconds": 1.85
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.5540065382208142,
+      "val_loss": 0.9374085028966268,
+      "val_accuracy": 0.7428571428571429,
+      "val_macro_f1": 0.6372312141203348,
+      "val_weighted_f1": 0.7371627402137183,
+      "duration_seconds": 1.97
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.5308039967252427,
+      "val_loss": 0.9527142961819967,
+      "val_accuracy": 0.7365079365079366,
+      "val_macro_f1": 0.6099640435170864,
+      "val_weighted_f1": 0.7268965861864036,
+      "duration_seconds": 1.71
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.5008450891791272,
+      "val_loss": 0.9552960673967997,
+      "val_accuracy": 0.7417989417989418,
+      "val_macro_f1": 0.6255535173390488,
+      "val_weighted_f1": 0.7370624247042645,
+      "duration_seconds": 1.75
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.47465294662143004,
+      "val_loss": 0.9558610598246257,
+      "val_accuracy": 0.7502645502645503,
+      "val_macro_f1": 0.6329543716239445,
+      "val_weighted_f1": 0.7441189441670026,
+      "duration_seconds": 1.81
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.46018799345846434,
+      "val_loss": 0.9643616954485575,
+      "val_accuracy": 0.7365079365079366,
+      "val_macro_f1": 0.6109657001193199,
+      "val_weighted_f1": 0.731316992448628,
+      "duration_seconds": 1.87
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.4357562768860024,
+      "val_loss": 0.9652221163113912,
+      "val_accuracy": 0.7386243386243386,
+      "val_macro_f1": 0.619642810191976,
+      "val_weighted_f1": 0.7320762344254791,
+      "duration_seconds": 2.02
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.41849617008902446,
+      "val_loss": 0.9486698865890503,
+      "val_accuracy": 0.7492063492063492,
+      "val_macro_f1": 0.6429348666969144,
+      "val_weighted_f1": 0.7465288587432053,
+      "duration_seconds": 1.96
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.4029454142481339,
+      "val_loss": 0.9518048127492269,
+      "val_accuracy": 0.744973544973545,
+      "val_macro_f1": 0.6312919422013493,
+      "val_weighted_f1": 0.7378742861764858,
+      "duration_seconds": 1.67
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.38378493713230644,
+      "val_loss": 0.9610390782356262,
+      "val_accuracy": 0.7439153439153439,
+      "val_macro_f1": 0.6134831130551041,
+      "val_weighted_f1": 0.7374702205189652,
+      "duration_seconds": 2.36
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.37108930920352456,
+      "val_loss": 0.947883935769399,
+      "val_accuracy": 0.7555555555555555,
+      "val_macro_f1": 0.6211582719440417,
+      "val_weighted_f1": 0.7471948300848791,
+      "duration_seconds": 1.96
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.36179616486951083,
+      "val_loss": 0.9581478754679362,
+      "val_accuracy": 0.7502645502645503,
+      "val_macro_f1": 0.6351693101743869,
+      "val_weighted_f1": 0.744132168010453,
+      "duration_seconds": 1.76
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.34384403333944435,
+      "val_loss": 0.9430682420730591,
+      "val_accuracy": 0.7566137566137566,
+      "val_macro_f1": 0.6297635975923203,
+      "val_weighted_f1": 0.7493296563473125,
+      "duration_seconds": 1.48
+    },
+    {
+      "epoch": 31,
+      "train_loss": 0.33277272229560284,
+      "val_loss": 0.9355188488960267,
+      "val_accuracy": 0.7566137566137566,
+      "val_macro_f1": 0.6274514035666715,
+      "val_weighted_f1": 0.7509776337639943,
+      "duration_seconds": 1.98
+    },
+    {
+      "epoch": 32,
+      "train_loss": 0.32619768293464885,
+      "val_loss": 0.9443183422088623,
+      "val_accuracy": 0.7597883597883598,
+      "val_macro_f1": 0.6294202822347482,
+      "val_weighted_f1": 0.7527027513923774,
+      "duration_seconds": 1.47
+    },
+    {
+      "epoch": 33,
+      "train_loss": 0.3151929154052955,
+      "val_loss": 0.9398056268692017,
+      "val_accuracy": 0.7566137566137566,
+      "val_macro_f1": 0.6325340722396987,
+      "val_weighted_f1": 0.7513623536771836,
+      "duration_seconds": 1.6
+    },
+    {
+      "epoch": 34,
+      "train_loss": 0.31221365540468393,
+      "val_loss": 0.9428626100222269,
+      "val_accuracy": 0.7566137566137566,
+      "val_macro_f1": 0.6281637653579488,
+      "val_weighted_f1": 0.7486310776434496,
+      "duration_seconds": 1.7
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.30587376684670436,
+      "val_loss": 0.9436726490656535,
+      "val_accuracy": 0.762962962962963,
+      "val_macro_f1": 0.6334047556270459,
+      "val_weighted_f1": 0.7565003040398376,
+      "duration_seconds": 2.07
+    },
+    {
+      "epoch": 36,
+      "train_loss": 0.3043325255397989,
+      "val_loss": 0.9456599593162537,
+      "val_accuracy": 0.7597883597883598,
+      "val_macro_f1": 0.6309487386252971,
+      "val_weighted_f1": 0.753024275566055,
+      "duration_seconds": 1.95
+    },
+    {
+      "epoch": 37,
+      "train_loss": 0.29907712540706666,
+      "val_loss": 0.9416006366411845,
+      "val_accuracy": 0.7544973544973544,
+      "val_macro_f1": 0.6267582725258799,
+      "val_weighted_f1": 0.7480247648416278,
+      "duration_seconds": 1.62
+    },
+    {
+      "epoch": 38,
+      "train_loss": 0.3009526477891858,
+      "val_loss": 0.9417641997337342,
+      "val_accuracy": 0.7597883597883598,
+      "val_macro_f1": 0.6346452340684348,
+      "val_weighted_f1": 0.7540877785812992,
+      "duration_seconds": 1.87
+    },
+    {
+      "epoch": 39,
+      "train_loss": 0.29595241263634015,
+      "val_loss": 0.9419000029563904,
+      "val_accuracy": 0.7597883597883598,
+      "val_macro_f1": 0.6353901979512909,
+      "val_weighted_f1": 0.7537066198737741,
+      "duration_seconds": 1.91
+    },
+    {
+      "epoch": 40,
+      "train_loss": 0.29257474088368296,
+      "val_loss": 0.9420705517133077,
+      "val_accuracy": 0.7587301587301587,
+      "val_macro_f1": 0.6310354059756983,
+      "val_weighted_f1": 0.7523341382776726,
+      "duration_seconds": 1.8
+    }
+  ],
+  "best_validation_macro_f1": 0.6429348666969144,
+  "test_results": {
+    "accuracy": 0.7407407407407407,
+    "macro_precision": 0.6331259183906284,
+    "macro_recall": 0.5855365480675842,
+    "macro_f1": 0.591337761975262,
+    "weighted_precision": 0.7356699024954299,
+    "weighted_recall": 0.7407407407407407,
+    "weighted_f1": 0.7304756692800625,
+    "test_loss": 0.8626465956370036
+  },
+  "per_class_metrics": {
+    "Affiliate License-Licensee": {
+      "precision": 0.5,
+      "recall": 0.25,
+      "f1-score": 0.3333333333333333,
+      "support": 4.0
+    },
+    "Affiliate License-Licensor": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "Agreement Date": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "Anti-Assignment": {
+      "precision": 0.8524590163934426,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.859504132231405,
+      "support": 60.0
+    },
+    "Audit Rights": {
+      "precision": 0.8676470588235294,
+      "recall": 0.9365079365079365,
+      "f1-score": 0.9007633587786259,
+      "support": 63.0
+    },
+    "Cap On Liability": {
+      "precision": 0.8541666666666666,
+      "recall": 0.7454545454545455,
+      "f1-score": 0.7961165048543689,
+      "support": 55.0
+    },
+    "Change Of Control": {
+      "precision": 0.65,
+      "recall": 0.5416666666666666,
+      "f1-score": 0.5909090909090909,
+      "support": 24.0
+    },
+    "Competitive Restriction Exception": {
+      "precision": 0.5,
+      "recall": 0.2,
+      "f1-score": 0.2857142857142857,
+      "support": 10.0
+    },
+    "Covenant Not To Sue": {
+      "precision": 0.7727272727272727,
+      "recall": 1.0,
+      "f1-score": 0.8717948717948718,
+      "support": 17.0
+    },
+    "Document Name": {
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "f1-score": 0.9411764705882353,
+      "support": 16.0
+    },
+    "Effective Date": {
+      "precision": 0.5,
+      "recall": 0.26666666666666666,
+      "f1-score": 0.34782608695652173,
+      "support": 15.0
+    },
+    "Exclusivity": {
+      "precision": 0.4473684210526316,
+      "recall": 0.425,
+      "f1-score": 0.4358974358974359,
+      "support": 40.0
+    },
+    "Expiration Date": {
+      "precision": 0.775,
+      "recall": 0.7560975609756098,
+      "f1-score": 0.7654320987654321,
+      "support": 41.0
+    },
+    "Governing Law": {
+      "precision": 1.0,
+      "recall": 0.9555555555555556,
+      "f1-score": 0.9772727272727273,
+      "support": 45.0
+    },
+    "Insurance": {
+      "precision": 0.9473684210526315,
+      "recall": 0.9818181818181818,
+      "f1-score": 0.9642857142857143,
+      "support": 55.0
+    },
+    "Ip Ownership Assignment": {
+      "precision": 0.7272727272727273,
+      "recall": 0.7741935483870968,
+      "f1-score": 0.75,
+      "support": 31.0
+    },
+    "Irrevocable Or Perpetual License": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "Joint Ip Ownership": {
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1-score": 0.6,
+      "support": 10.0
+    },
+    "License Grant": {
+      "precision": 0.6567164179104478,
+      "recall": 0.676923076923077,
+      "f1-score": 0.6666666666666666,
+      "support": 65.0
+    },
+    "Liquidated Damages": {
+      "precision": 0.5,
+      "recall": 0.4,
+      "f1-score": 0.4444444444444444,
+      "support": 10.0
+    },
+    "Minimum Commitment": {
+      "precision": 0.5869565217391305,
+      "recall": 0.675,
+      "f1-score": 0.627906976744186,
+      "support": 40.0
+    },
+    "Most Favored Nation": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1-score": 0.4,
+      "support": 4.0
+    },
+    "No-Solicit Of Customers": {
+      "precision": 0.5,
+      "recall": 0.25,
+      "f1-score": 0.3333333333333333,
+      "support": 4.0
+    },
+    "No-Solicit Of Employees": {
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1-score": 0.6666666666666666,
+      "support": 8.0
+    },
+    "Non-Compete": {
+      "precision": 0.52,
+      "recall": 0.52,
+      "f1-score": 0.52,
+      "support": 25.0
+    },
+    "Non-Disparagement": {
+      "precision": 0.8,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.7272727272727273,
+      "support": 6.0
+    },
+    "Non-Transferable License": {
+      "precision": 0.25,
+      "recall": 0.1111111111111111,
+      "f1-score": 0.15384615384615385,
+      "support": 9.0
+    },
+    "Notice Period To Terminate Renewal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "Parties": {
+      "precision": 0.9661016949152542,
+      "recall": 0.9827586206896551,
+      "f1-score": 0.9743589743589743,
+      "support": 58.0
+    },
+    "Post-Termination Services": {
+      "precision": 0.6153846153846154,
+      "recall": 0.7804878048780488,
+      "f1-score": 0.6881720430107527,
+      "support": 41.0
+    },
+    "Price Restrictions": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "Renewal Term": {
+      "precision": 0.5333333333333333,
+      "recall": 0.9411764705882353,
+      "f1-score": 0.6808510638297872,
+      "support": 17.0
+    },
+    "Revenue/Profit Sharing": {
+      "precision": 0.7115384615384616,
+      "recall": 0.9024390243902439,
+      "f1-score": 0.7956989247311828,
+      "support": 41.0
+    },
+    "Rofr/Rofo/Rofn": {
+      "precision": 0.8333333333333334,
+      "recall": 0.5714285714285714,
+      "f1-score": 0.6779661016949152,
+      "support": 35.0
+    },
+    "Source Code Escrow": {
+      "precision": 0.75,
+      "recall": 0.5,
+      "f1-score": 0.6,
+      "support": 6.0
+    },
+    "Termination For Convenience": {
+      "precision": 0.8333333333333334,
+      "recall": 0.6521739130434783,
+      "f1-score": 0.7317073170731707,
+      "support": 23.0
+    },
+    "Third Party Beneficiary": {
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.5714285714285714,
+      "support": 4.0
+    },
+    "Uncapped Liability": {
+      "precision": 0.5909090909090909,
+      "recall": 0.7647058823529411,
+      "f1-score": 0.6666666666666666,
+      "support": 17.0
+    },
+    "Unlimited/All-You-Can-Eat-License": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "Volume Restriction": {
+      "precision": 0.5294117647058824,
+      "recall": 0.5625,
+      "f1-score": 0.5454545454545454,
+      "support": 16.0
+    },
+    "Warranty Duration": {
+      "precision": 0.631578947368421,
+      "recall": 0.75,
+      "f1-score": 0.6857142857142857,
+      "support": 16.0
+    },
+    "accuracy": 0.7407407407407407,
+    "macro avg": {
+      "precision": 0.6331259183906284,
+      "recall": 0.5855365480675842,
+      "f1-score": 0.591337761975262,
+      "support": 945.0
+    },
+    "weighted avg": {
+      "precision": 0.7356699024954299,
+      "recall": 0.7407407407407407,
+      "f1-score": 0.7304756692800625,
+      "support": 945.0
+    }
+  }
+}

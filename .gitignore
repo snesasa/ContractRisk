@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables & Secrets
+.env
+*.local
+
+# Database & Storage
+storage/pgdata/
+storage/contracts/*
+!storage/contracts/.gitkeep
+storage/reports/*
+!storage/reports/.gitkeep
+
+# ML Model Checkpoints & Large Files
+ml/models/*
+!ml/models/.gitkeep
+knowledge_base/faiss_index/*
+!knowledge_base/faiss_index/.gitkeep
+
+# Node / React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
