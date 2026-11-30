@@ -61,3 +61,27 @@ npm run dev
 ```powershell
 python -m pytest backend/tests/ -v
 ```
+
+---
+
+## Updated UI Labels
+
+- "Explore with Qwen3 →" has been renamed to **"Explain Risk →"**.
+- "BERT Category:" is now displayed as **"Clause Category:"**.
+- The label for the FAISS retrieval section has been simplified to **"Dataset Clauses"**.
+
+These changes make the interface more approachable for non‑technical users.
+
+## Export Report Feature
+
+A new endpoint has been added to download analysis reports:
+
+```
+GET /api/contracts/{contract_id}/export?format=pdf|json
+```
+
+- **PDF** format generates a printable report using `backend/app/reporting/report_generator.py`.
+- **JSON** format returns the raw report data.
+- The UI now includes a **Download Report** button on the results page, allowing users to retrieve the report in either format.
+
+Make sure the `storage/reports/` directory exists (it is ignored via `.gitignore`).
